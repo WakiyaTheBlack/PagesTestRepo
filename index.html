@@ -1,40 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html]>
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Test Page - WakiyaTheBlack</title>
-  <style>
-    body {
-      background-color: #121212;
-      color: #00ffcc;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      height: 100vh;
-      margin: 0;
-    }
-    h1 {
-      font-size: 3rem;
-      margin-bottom: 0.5rem;
-    }
-    p {
-      font-size: 1.2rem;
-      color: #a0f0d0;
-    }
-    footer {
-      position: absolute;
-      bottom: 10px;
-      font-size: 0.9rem;
-      color: #444;
-    }
-  </style>
+    <title>Canvas</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+        html, body {
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: black;
+        }
+
+        canvas {
+            outline: 1px solid grey;
+        }
+
+    </style>
 </head>
 <body>
-  <h1>Welcome to WebArtTesterSite</h1>
-  <p>By WakiyaTheBlack</p>
-  <footer>GitHub Pages test index.html</footer>
+    <script src="./bundle.js""></script>
 </body>
 </html>
